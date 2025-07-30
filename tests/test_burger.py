@@ -1,5 +1,5 @@
 from praktikum.burger import Burger
-from data import DATA_INGREDIENTS
+from data import DATA_BURGER
 
 class TestBurger:
     
@@ -22,8 +22,8 @@ class TestBurger:
 
     def test_move_ingredient(self):
         burger = Burger()
-        ingredient1 = DATA_INGREDIENTS[0]["ingredient"]
-        ingredient2 = DATA_INGREDIENTS[1]["ingredient"]
+        ingredient1 = DATA_BURGER[0]["ingredient"]
+        ingredient2 = DATA_BURGER[1]["ingredient"]
         burger.add_ingredient(ingredient1)
         burger.add_ingredient(ingredient2)
         burger.move_ingredient(0, 1)
